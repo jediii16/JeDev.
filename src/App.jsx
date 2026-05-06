@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
+import { Analytics } from '@vercel/analytics/react';
 import {
   clouds,
   contactItems,
@@ -258,6 +259,7 @@ function App() {
       </main>
 
       <footer className="site-footer">JeDev. © 2026 Jed Tenorio. All rights reserved.</footer>
+      <Analytics />
     </div>
   );
 }
