@@ -44,10 +44,10 @@ export const heroLines = [
   ['prompt', 'jed@cloud:~$'],
   ['cmd', 'cat hero.jsx'],
   ['code', '<h1>Hello, world!</h1>'],
-  ['code', '<p>Building clean interfaces.</p>'],
+  ['code', '<p>Welcome to Jed\'s Portfolio!</p>'],
   ['code', 'const stack = ["React", "Tailwind", "GSAP"];'],
   ['code', 'export default function JeDev() { return <Portfolio />; }'],
-  ['output', '> Building clean, user-friendly websites.'],
+  ['output', '> check my cv and projects! vv'],
 ];
 
 export const socials = [
@@ -62,6 +62,7 @@ export const socials = [
 export const contactItems = [
   ['email', 'jedittenorio@gmail.com', FaEnvelope],
   ['phone', '+63 975 933 0520', FaPhone],
+  ['phone', '+63 993 869 3458', FaPhone],
 ];
 
 export const skillGroups = [
